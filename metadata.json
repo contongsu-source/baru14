@@ -1,0 +1,27 @@
+{
+  "name": "Absensi CV 9BA Pro",
+  "short_name": "9BA Absen",
+  "description": "Sistem Manajemen Staf dan Kas CV Sembilan Bintang Abadi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9faff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3002/3002231.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3002/3002231.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
